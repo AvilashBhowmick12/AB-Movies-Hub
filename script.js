@@ -18,6 +18,7 @@ const closeIcon = document.getElementById('close-icon');
 
 // Store the movie data in an array for easier manipulation
 const movies = [
+    { title: " Adhure hum adhure tum 2026 ", image: "images/movie333.jpg", link: "    https://drive.google.com/drive/folders/1yLZURFWvD1Mmw4n0iPIUaKp0F8Tiyy3C    "},
     { title: " Dhindora (2026) (Season 2) ", image: "images/movie332.jpg", link: "    https://drive.google.com/drive/folders/1mFqrM2nYtMQTyKH1j4bLml6g643BJiUT    "},
     { title: " Parivarik ManuRanjan (2026) ", image: "images/movie331.jpg", link: "    https://drive.google.com/drive/folders/1qEUCzxb6Frx1U0G274B-BkLFpOFgjb3i    "},
     { title: " Prahaar (2026) Hindi ", image: "images/movie329.jpg", link: "    https://drive.google.com/drive/folders/10mx7xbT8mohNEY_m_9Q-EFd2_K2J0pTh    "},

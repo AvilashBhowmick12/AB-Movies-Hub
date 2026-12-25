@@ -18,6 +18,7 @@ const closeIcon = document.getElementById('close-icon');
 
 // Store the movie data in an array for easier manipulation
 const movies = [
+    { title: " Tumbbad 2018 ", image: "images/movie335.jpg", link: "    https://drive.google.com/drive/folders/1Pwnm0XEsNMM0ymbGUv1r_bq1BTfDTRy9    "},
     { title: " Eetha 2026 ", image: "images/movie334.jpg", link: "    https://drive.google.com/drive/folders/1MTmPE-jq3d9OK4sPDihVbBY4_LFGXryj    "},
     { title: " Adhure hum adhure tum 2026 ", image: "images/movie333.jpg", link: "    https://drive.google.com/drive/folders/1yLZURFWvD1Mmw4n0iPIUaKp0F8Tiyy3C    "},
     { title: " Dhindora (2026) (Season 2) ", image: "images/movie332.jpg", link: "    https://drive.google.com/drive/folders/1mFqrM2nYtMQTyKH1j4bLml6g643BJiUT    "},

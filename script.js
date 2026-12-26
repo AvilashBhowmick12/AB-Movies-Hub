@@ -18,6 +18,7 @@ const closeIcon = document.getElementById('close-icon');
 
 // Store the movie data in an array for easier manipulation
 const movies = [
+    { title: " Aakasamlo Oka Tara 2026 ", image: "images/movie337.jpg", link: "    https://drive.google.com/drive/folders/1AUJL9upKCxk2ZpTqtpMg3k05LByOC5cg    "},
     { title: " Chor Nikal Ke Bhaga 2 2026 ", image: "images/movie336.jpg", link: "    https://drive.google.com/drive/folders/1RRgkAha9cAK_9ekO-kZikT79mzeKUEsi    "},
     { title: " Tumbbad 2018 ", image: "images/movie335.jpg", link: "    https://drive.google.com/drive/folders/1Pwnm0XEsNMM0ymbGUv1r_bq1BTfDTRy9    "},
     { title: " Eetha 2026 ", image: "images/movie334.jpg", link: "    https://drive.google.com/drive/folders/1MTmPE-jq3d9OK4sPDihVbBY4_LFGXryj    "},
